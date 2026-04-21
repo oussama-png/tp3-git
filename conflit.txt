@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 La premiäre ligne modifiÇe 
+=======
+La premiäre ligne change 
+>>>>>>> branche2
 La deuxiäme ligne 
 La troisiäme ligne 
